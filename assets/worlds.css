@@ -1,0 +1,142 @@
+/* ===== عوالم المستويات: لكل مستوى مشهد وألوان وزخرفة وشكل خاص به ===== */
+:root{--w1:#0e5a55;--w2:#083f3c;--w3:#b8862b;--w-soft:#dceeea}
+body{transition:background .6s ease}
+body[data-world]{
+  --teal:var(--w1);--teal-deep:var(--w2);--teal-soft:var(--w-soft);--gold:var(--w3);
+  background:
+    radial-gradient(900px 500px at 85% -10%, color-mix(in srgb,var(--w3) 26%, transparent), transparent 60%),
+    radial-gradient(800px 520px at -10% 110%, color-mix(in srgb,var(--w1) 26%, transparent), transparent 60%),
+    linear-gradient(160deg,color-mix(in srgb,var(--w-soft) 60%, var(--bg)),var(--bg2));
+}
+@media (prefers-color-scheme:dark){
+  body[data-world]{
+    --teal:color-mix(in srgb,var(--w1) 52%, #ffffff);
+    --teal-deep:color-mix(in srgb,var(--w1) 38%, #ffffff);
+    --teal-soft:color-mix(in srgb,var(--w1) 32%, #0e201d);
+    --gold:color-mix(in srgb,var(--w3) 62%, #ffffff);
+  }
+}
+
+/* ألوان كل عالم */
+body[data-world="1"]{--w1:#9a5a1e;--w2:#5f3510;--w3:#177e76;--w-soft:#f3e2c7}   /* الأنبياء: رمل وبحر */
+body[data-world="2"]{--w1:#0e6b4f;--w2:#073d2e;--w3:#b8862b;--w-soft:#d9efe2}   /* القرآن: زمردي وذهبي */
+body[data-world="3"]{--w1:#14665a;--w2:#23232b;--w3:#b8862b;--w-soft:#e9dfc9}   /* السيرة: أسود الكعبة وأخضر القبة */
+body[data-world="4"]{--w1:#8a5a2b;--w2:#4e2f16;--w3:#a63d2f;--w-soft:#f0e0c0}   /* الأحاديث: رق وختم أحمر */
+body[data-world="5"]{--w1:#0e7c86;--w2:#084c5c;--w3:#c0533f;--w-soft:#d7f0f2}   /* الفقه: ماء فيروزي وسجادة حمراء */
+body[data-world="6"]{--w1:#7c2d3e;--w2:#471824;--w3:#1e6b4f;--w-soft:#f2e3d5}   /* الصحابة: رايات عنابية وخضراء */
+body[data-world="7"]{--w1:#2e7d32;--w2:#17451f;--w3:#c94f7c;--w-soft:#e2f2dc}   /* الأخلاق: حديقة وورد */
+body[data-world="8"]{--w1:#4a5a74;--w2:#26334a;--w3:#b07d2b;--w-soft:#e3e8f0}   /* التاريخ: حجر القلاع */
+body[data-world="9"]{--w1:#14507e;--w2:#0a2f4d;--w3:#d98e4a;--w-soft:#dcecf5}   /* قصص وعبر: بحر وغار */
+body[data-world="10"]{--w1:#6b3f22;--w2:#3d2313;--w3:#8c6a1f;--w-soft:#efe3cf}  /* الحكيم: خشب المكتبة */
+
+/* زخرفة الخلفية تختلف في كل عالم */
+body[data-world="1"] .pattern{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='28' viewBox='0 0 56 28'%3E%3Cpath d='M0 18 Q14 6 28 18 T56 18' fill='none' stroke='%239a5a1e' stroke-opacity='.22' stroke-width='2'/%3E%3C/svg%3E")}
+body[data-world="2"] .pattern{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%230e6b4f' stroke-opacity='.2'%3E%3Cpath d='M32 6 39 25 58 32 39 39 32 58 25 39 6 32 25 25Z'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E")}
+body[data-world="3"] .pattern{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cpath d='M24 4 44 24 24 44 4 24Z' fill='none' stroke='%2314665a' stroke-opacity='.2' stroke-width='1.6'/%3E%3C/svg%3E")}
+body[data-world="4"] .pattern{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='36' viewBox='0 0 72 36'%3E%3Cg stroke='%238a5a2b' stroke-opacity='.22' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M6 10h44M14 24h52'/%3E%3C/g%3E%3Ccircle cx='62' cy='10' r='2.6' fill='%23a63d2f' fill-opacity='.35'/%3E%3C/svg%3E")}
+body[data-world="5"] .pattern{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='52' height='64' viewBox='0 0 52 64'%3E%3Cpath d='M26 8c7 10 12 17 12 24a12 12 0 1 1-24 0c0-7 5-14 12-24Z' fill='none' stroke='%230e7c86' stroke-opacity='.22' stroke-width='2'/%3E%3C/svg%3E")}
+body[data-world="6"] .pattern{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='40' viewBox='0 0 64 40'%3E%3Cpath d='M4 4h56' stroke='%237c2d3e' stroke-opacity='.25' stroke-width='2'/%3E%3Cpath d='M10 4l7 14 7-14M34 4l7 14 7-14' fill='%237c2d3e' fill-opacity='.18'/%3E%3C/svg%3E")}
+body[data-world="7"] .pattern{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cpath d='M28 46C14 38 10 22 14 8c14 2 24 12 24 26 0 6-4 10-10 12Z' fill='none' stroke='%232e7d32' stroke-opacity='.2' stroke-width='2'/%3E%3Cpath d='M18 42C24 32 30 22 36 14' fill='none' stroke='%232e7d32' stroke-opacity='.16' stroke-width='1.6'/%3E%3C/svg%3E")}
+body[data-world="8"] .pattern{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%234a5a74' stroke-opacity='.22' stroke-width='1.8'%3E%3Cpath d='M0 16h64M16 0v16M48 0v16M32 16v16M0 32h64'/%3E%3C/g%3E%3C/svg%3E")}
+body[data-world="9"] .pattern{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cpath d='M28 10a18 18 0 1 1-18 18 13 13 0 1 0 13-13 8 8 0 1 1-8 8' fill='none' stroke='%2314507e' stroke-opacity='.2' stroke-width='2'/%3E%3C/svg%3E")}
+body[data-world="10"] .pattern{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='56' viewBox='0 0 48 56'%3E%3Cg fill='none' stroke='%236b3f22' stroke-opacity='.22' stroke-width='2'%3E%3Cpath d='M10 6v44M22 10v40M34 6v44M4 50h40'/%3E%3C/g%3E%3C/svg%3E")}
+
+/* شريط العوالم في الواجهة */
+.world-strip{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin-top:18px;position:relative;z-index:1}
+.world-tile{position:relative;height:58px;padding:0;border:1.5px solid rgba(217,164,65,.55);border-radius:12px;overflow:hidden;background:#123}
+.world-tile svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.world-tile span{position:absolute;inset-inline:0;bottom:0;padding:10px 2px 3px;font-size:.66rem;font-weight:700;color:#fff;
+  background:linear-gradient(180deg,transparent,rgba(10,8,4,.72));line-height:1.3}
+.world-tile:hover{border-color:var(--gold-bright)}
+.world-tile.locked-tile svg{filter:grayscale(.3) brightness(.88)}
+
+/* خريطة المستويات: بطاقة لكل عالم بمشهده */
+.map::before{display:none}
+@media (min-width:640px){.map{grid-template-columns:1fr 1fr}}
+.level-card{flex-direction:column;align-items:stretch;padding:0;overflow:hidden;
+  border-color:color-mix(in srgb,var(--ca,#b8862b) 42%, var(--line))}
+.level-card.current{border-color:var(--ca,#b8862b);background:var(--card);
+  box-shadow:0 12px 28px color-mix(in srgb,var(--ca,#b8862b) 30%, transparent)}
+.level-scene{position:relative;display:block;height:126px;flex:0 0 auto;background:#234}
+.level-scene>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.level-card.locked .level-scene>svg{filter:grayscale(.3) brightness(.84)}
+.level-scene .level-num{position:absolute;top:10px;inset-inline-start:10px}
+.level-card:not(.locked) .level-num{background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--ca,#0e5a55) 72%, #fff),var(--ca,#0e5a55) 78%)}
+.stars-chip{position:absolute;bottom:10px;inset-inline-end:10px;background:rgba(18,14,6,.58);color:#ffd873;
+  border-radius:99px;padding:3px 11px;font-size:.95rem;letter-spacing:2px;line-height:1.5}
+.stars-chip .off{color:rgba(255,255,255,.38)}
+.lock-note{position:absolute;bottom:10px;inset-inline-start:10px;background:rgba(18,14,6,.58);color:#f3e9d2;
+  border-radius:99px;padding:4px 12px;font-size:.78rem;font-weight:700}
+.level-body{display:block;padding:14px 16px 16px}
+.level-body .t{display:block}
+.level-body .d{display:block;margin-top:2px}
+.level-card .diff{background:color-mix(in srgb,var(--ca,#0e5a55) 16%, var(--card));color:var(--ca,#0e5a55)}
+@media (prefers-color-scheme:dark){.level-card .diff{color:color-mix(in srgb,var(--ca,#0e5a55) 45%, #fff)}}
+.level-foot{display:block;margin-top:9px;font-size:.84rem;font-weight:700;color:var(--ca,#0e5a55)}
+@media (prefers-color-scheme:dark){.level-foot{color:color-mix(in srgb,var(--ca,#0e5a55) 45%, #fff)}}
+.level-card.locked .level-foot{color:var(--muted)}
+
+/* مشهد العالم داخل اللعب */
+.scene-banner{position:relative;height:clamp(148px,34vw,196px);border-radius:24px;overflow:hidden;
+  margin-bottom:14px;border:1.5px solid color-mix(in srgb,var(--w1) 55%, var(--line));
+  box-shadow:var(--shadow);background:#234}
+.scene-art{position:absolute;inset:0;overflow:hidden}
+.scene-art svg{width:100%;height:100%;display:block;
+  transform:scale(1.12) translateX(calc(var(--pan,0)*1px));transition:transform .9s ease}
+.scene-caption{position:absolute;inset-inline:0;bottom:0;padding:34px 18px 13px;color:#fff;
+  background:linear-gradient(180deg,transparent,rgba(8,6,3,.68));pointer-events:none}
+.scene-caption .t{display:block;font-size:1.55rem;font-weight:700;line-height:1.5;text-shadow:0 2px 10px rgba(0,0,0,.45)}
+.scene-caption .s{display:block;font-size:.92rem;color:#f0e6cf;line-height:1.7}
+.scene-step{position:absolute;top:12px;inset-inline-end:12px;background:rgba(10,8,4,.55);color:#ffe9b8;
+  border-radius:99px;padding:4px 13px;font-size:.82rem;font-weight:700}
+.result-scene{position:relative;height:138px;border-radius:18px;overflow:hidden;margin-bottom:6px;background:#234}
+.result-scene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.result .trophy{width:70px;height:70px}
+
+/* عناصر اللعب تتلون بلون العالم */
+body[data-world] .qcard{border-top:6px solid var(--w1)}
+body[data-world] .next-btn{background:linear-gradient(180deg,var(--w1),var(--w2));box-shadow:0 10px 22px color-mix(in srgb,var(--w2) 45%, transparent)}
+body[data-world] .progress .fill{background:linear-gradient(90deg,var(--w1),var(--w3))}
+body[data-world] .opt:hover:not(:disabled){border-color:var(--w1);background:color-mix(in srgb,var(--w-soft) 65%, var(--card2))}
+body[data-world] .tool:hover:not(:disabled){background:var(--w-soft)}
+body[data-world] .cta{background:linear-gradient(180deg,color-mix(in srgb,var(--w3) 72%, #fff),var(--w3));color:#fff8e7;text-shadow:0 1px 3px rgba(0,0,0,.35)}
+body[data-world] .cta.secondary{background:transparent;color:var(--teal);text-shadow:none}
+
+/* شكل البطاقة والأزرار يختلف من عالم لعالم */
+body[data-world="2"] .scene-banner{border-radius:110px 110px 24px 24px}
+body[data-world="4"] .scene-banner{border-radius:8px}
+body[data-world="4"] .qcard{border-radius:8px;border-inline:4px double var(--w1)}
+body[data-world="7"] .scene-banner{border-radius:44px}
+body[data-world="7"] .qcard{border-radius:34px}
+body[data-world="8"] .scene-banner{border-radius:6px}
+body[data-world="8"] .qcard{border-radius:6px;border-width:2px}
+body[data-world="9"] .scene-banner{border-radius:70px 70px 20px 20px}
+body[data-world="10"] .scene-banner{border-radius:14px}
+body[data-world="10"] .qcard{border-radius:12px}
+body[data-world="6"] .qcard{border-radius:16px}
+body[data-world="8"] .opt .letter,body[data-world="4"] .opt .letter{border-radius:6px}
+body[data-world="6"] .opt .letter{border-radius:4px;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+body[data-world="7"] .opt .letter{border-radius:3px 50% 3px 50%}
+body[data-world="10"] .opt .letter{border-radius:8px}
+body[data-world="9"] .opt{border-radius:20px}
+body[data-world="7"] .opt{border-radius:22px}
+
+/* خط السؤال وعنوان المشهد يختلفان بحسب العالم */
+body[data-world="1"] .question,body[data-world="3"] .question,body[data-world="5"] .question,
+body[data-world="6"] .question,body[data-world="7"] .question,body[data-world="8"] .question,
+body[data-world="9"] .question{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;font-size:clamp(1.25rem,4.8vw,1.55rem);line-height:1.85}
+body[data-world="4"] .scene-caption .t,body[data-world="10"] .scene-caption .t{font-family:"Aref Ruqaa",Amiri,serif;font-size:1.75rem}
+body[data-world="6"] .scene-caption .t,body[data-world="8"] .scene-caption .t{font-family:Cairo,"IBM Plex Sans Arabic",sans-serif;font-weight:800}
+body[data-world="2"] .scene-caption .t{font-family:Amiri,serif;font-size:1.8rem}
+
+@media (max-width:639px){
+  .world-strip{grid-template-columns:repeat(5,1fr)}
+  .world-tile{height:52px}
+  .level-scene{height:118px}
+  .level-body .d{display:block;font-size:.86rem}
+  .scene-caption .t{font-size:1.35rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .scene-art svg{transition:none}
+  body{transition:none}
+}

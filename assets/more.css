@@ -1,0 +1,254 @@
+/* ===== إضافات: المصحف، الأذكار، التسبيح، الوثائقيات ===== */
+.home-card.mushaf{background:linear-gradient(150deg,#0e5a55,#073b38 60%,#8c6a1f)}
+.home-card.adhkar{background:linear-gradient(150deg,#2e7d32,#14532d 62%,#0a4038)}
+.home-card.docs{background:linear-gradient(150deg,#14507e,#0d2f4a 62%,#33204d)}
+.home-card.tasbih{background:linear-gradient(150deg,#b8862b,#7c4d08 62%,#5c2c3e)}
+
+/* المصحف: قائمة السور */
+.surah-list{display:grid;gap:10px}
+@media(min-width:640px){.surah-list{grid-template-columns:repeat(2,1fr)}}
+.surah-card{display:flex;gap:12px;align-items:center;text-align:start;width:100%;
+  background:var(--card);border:1.5px solid var(--line);border-radius:18px;
+  padding:13px 15px;color:var(--ink);box-shadow:0 6px 18px rgba(90,64,20,.08)}
+.surah-card:hover{border-color:var(--gold)}
+.surah-card .s-num{flex:0 0 46px;width:46px;height:46px;display:grid;place-items:center;
+  color:#fff8e7;font-weight:800;font-size:.95rem;
+  background:radial-gradient(circle at 35% 30%,var(--gold-bright),var(--gold) 72%);
+  clip-path:polygon(50% 0,63% 12%,82% 7%,88% 25%,100% 38%,93% 55%,100% 72%,86% 82%,82% 100%,64% 92%,50% 100%,36% 92%,18% 100%,14% 82%,0 72%,7% 55%,0 38%,12% 25%,18% 7%,37% 12%)}
+.surah-card .s-name{display:block;font-family:Amiri,serif;font-size:1.3rem;font-weight:700;line-height:1.5}
+.surah-card .s-meta{display:block;color:var(--muted);font-size:.85rem;line-height:1.7}
+.surah-card .s-go{margin-inline-start:auto;font-weight:800;color:var(--gold);flex:0 0 auto}
+.mushaf-tools{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:14px 0}
+.mushaf-tools .chip{cursor:pointer}
+.juz-jump{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;margin-bottom:16px}
+.juz-jump select,.juz-jump input{font-family:inherit;font-size:1rem;padding:10px 12px;border-radius:14px;
+  border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+.juz-jump input{width:110px;text-align:center}
+
+/* صفحة السورة */
+.surah-head{text-align:center;border-radius:24px;padding:24px 18px 18px;color:#fdf6e3;
+  background:linear-gradient(150deg,#0d5f59,#073b38 65%,#052e2b);
+  border:1px solid rgba(217,164,65,.55);box-shadow:var(--shadow);position:relative;overflow:hidden}
+.surah-head::after{content:"";position:absolute;inset:9px;border:1px solid rgba(217,164,65,.4);border-radius:17px;pointer-events:none}
+.surah-head h2{font-family:Amiri,serif;font-size:2.1rem;margin:0 0 4px;line-height:1.6}
+.surah-head .sh-meta{color:#e9e2cb;font-size:.95rem;line-height:1.9}
+.surah-head .basmala{font-family:Amiri,serif;font-size:1.55rem;color:var(--gold-bright);margin-top:12px;line-height:2}
+.recite-bar{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;align-items:center;margin:16px 0 6px}
+.recite-bar select{font-family:inherit;padding:10px;border-radius:14px;border:1.5px solid var(--line);
+  background:var(--card);color:var(--ink);font-size:.95rem}
+.quran-page{background:var(--card);border:1px solid var(--line);border-radius:22px;
+  padding:22px 20px;margin-top:14px;box-shadow:var(--shadow)}
+.quran-page .qp-head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  color:var(--muted);font-size:.88rem;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:14px}
+.ayahs{font-family:Amiri,serif;font-size:1.62rem;line-height:2.35;text-align:justify}
+.ayah{cursor:pointer;border-radius:10px;padding:2px 3px;transition:background .2s}
+.ayah:hover{background:var(--gold-soft)}
+.ayah.playing{background:var(--teal-soft);box-shadow:inset 0 0 0 1.5px var(--teal)}
+.ayah .a-num{display:inline-grid;place-items:center;min-width:1.75em;height:1.75em;
+  font-size:.52em;font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:700;
+  color:var(--teal-deep);vertical-align:middle;margin:0 .18em;
+  background:radial-gradient(circle at 35% 30%,var(--gold-bright),var(--gold) 75%);
+  color:#fff8e7;border-radius:50%}
+@media (prefers-color-scheme:dark){.ayah .a-num{color:#1c1503}}
+.tafsir-box{margin-top:14px;background:var(--card2);border:1px solid var(--line);
+  border-radius:18px;padding:16px 18px;line-height:2}
+.tafsir-box h3{margin:0 0 6px;font-family:Amiri,serif;font-size:1.2rem;color:var(--teal-deep)}
+@media (prefers-color-scheme:dark){.tafsir-box h3{color:var(--gold-bright)}}
+.tafsir-box .t-src{color:var(--muted);font-size:.85rem;margin-top:8px}
+.surah-nav{display:flex;gap:10px;margin-top:18px}
+.surah-nav button{flex:1}
+.ayah-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+
+/* الأذكار */
+.dhikr-list{display:grid;gap:14px}
+.dhikr-card{background:var(--card);border:1.5px solid var(--line);border-radius:22px;
+  padding:20px;box-shadow:0 8px 22px rgba(90,64,20,.09);position:relative}
+.dhikr-card.done{border-color:var(--good);background:var(--good-bg)}
+.dhikr-text{font-family:Amiri,serif;font-size:1.42rem;line-height:2.25;text-align:justify}
+.dhikr-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.dhikr-meta .tag{background:var(--gold-soft);color:var(--teal-deep);border-radius:99px;
+  padding:4px 13px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme:dark){.dhikr-meta .tag{color:var(--gold-bright)}}
+.dhikr-virtue{color:var(--muted);line-height:1.95;margin-top:10px;font-size:.95rem}
+.dhikr-count{display:flex;align-items:center;gap:14px;margin-top:14px}
+.count-btn{flex:1;border:none;border-radius:18px;padding:16px;font-size:1.15rem;font-weight:800;
+  color:#fff8e7;background:linear-gradient(150deg,var(--teal),var(--teal-deep));
+  box-shadow:0 8px 20px rgba(14,90,85,.3);min-height:60px}
+.count-btn:active{transform:scale(.985)}
+.dhikr-card.done .count-btn{background:linear-gradient(150deg,var(--good),#14532d)}
+.count-num{font-size:1.5rem;font-weight:800;min-width:76px;text-align:center;color:var(--teal-deep)}
+@media (prefers-color-scheme:dark){.count-num{color:var(--gold-bright)}}
+.count-reset{border:1.5px solid var(--line);background:var(--card);color:var(--muted);
+  border-radius:14px;padding:12px 16px;font-weight:700}
+.adhkar-progress{background:var(--card);border:1px solid var(--line);border-radius:18px;
+  padding:14px 18px;margin-bottom:16px;box-shadow:var(--shadow)}
+.adhkar-progress .row{display:flex;justify-content:space-between;font-weight:700;flex-wrap:wrap;gap:8px}
+
+/* التسبيح */
+.tasbih-wrap{text-align:center}
+.tasbih-phrase{font-family:Amiri,serif;font-size:clamp(1.7rem,6vw,2.4rem);line-height:1.9;
+  margin:18px auto 6px;max-width:34rem;color:var(--teal-deep)}
+@media (prefers-color-scheme:dark){.tasbih-phrase{color:var(--gold-bright)}}
+.tasbih-virtue{color:var(--muted);line-height:1.95;max-width:34rem;margin:0 auto}
+.tasbih-ring{position:relative;width:min(280px,78vw);aspect-ratio:1;margin:22px auto 8px}
+.tasbih-ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.tasbih-ring .ring-bg{fill:none;stroke:var(--line);stroke-width:10}
+.tasbih-ring .ring-fg{fill:none;stroke:url(#tasbih-grad);stroke-width:10;stroke-linecap:round;
+  transition:stroke-dashoffset .25s ease}
+.tasbih-btn{position:absolute;inset:13%;border:none;border-radius:50%;cursor:pointer;
+  background:radial-gradient(circle at 35% 28%,#12877e,#0a4a45 72%);color:#fdf6e3;
+  box-shadow:0 18px 40px rgba(8,63,60,.4),inset 0 2px 0 rgba(255,240,200,.35);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  font-family:inherit;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.tasbih-btn:active{transform:scale(.97)}
+.tasbih-btn .tb-num{font-size:3.4rem;font-weight:800;line-height:1.1}
+.tasbih-btn .tb-of{font-size:1rem;opacity:.85}
+.tasbih-btn .tb-tap{font-size:.95rem;font-weight:700;color:#ffe9b8}
+.tasbih-controls{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.tasbih-total{color:var(--muted);margin-top:14px;line-height:1.9}
+.video-filter{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:16px}
+.doc-badge{display:inline-block;background:var(--teal);color:#fdf6e3;border-radius:99px;
+  padding:2px 12px;font-size:.8rem;font-weight:700;align-self:flex-start}
+@media (prefers-reduced-motion:reduce){
+  .tasbih-ring .ring-fg,.ayah{transition:none}
+}
+
+/* ===== المصحف بملء الشاشة بشكل المصحف الأصلي =====
+   صفحات السور وفهرس المصحف وقصص الفيديو تخرج من العرض الضيق
+   وتملأ الشاشة، وباقي الأقسام كما هي */
+body[data-route="surah"] .wrap,
+body[data-route="mushaf"] .wrap,
+body[data-route="videos"] .wrap,
+body[data-route="docs"] .wrap{max-width:1120px;padding-inline:10px}
+body[data-route="surah"] .app-footer,
+body[data-route="mushaf"] .app-footer,
+body[data-route="videos"] .app-footer,
+body[data-route="docs"] .app-footer{max-width:760px;margin-inline:auto}
+@media(max-width:560px){
+  body[data-route="surah"] .wrap{padding-inline:6px}
+}
+
+/* فهرس السور: بطاقات أكبر وأوضح */
+#screen-mushaf .surah-list{gap:12px}
+@media(min-width:640px){#screen-mushaf .surah-list{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){#screen-mushaf .surah-list{grid-template-columns:repeat(3,1fr)}}
+#screen-mushaf .surah-card{padding:16px 18px;border-radius:20px;gap:14px}
+#screen-mushaf .surah-card .s-num{flex-basis:56px;width:56px;height:56px;font-size:1.1rem}
+#screen-mushaf .surah-card .s-name{font-size:1.55rem}
+#screen-mushaf .surah-card .s-meta{font-size:.92rem}
+#screen-mushaf .search-box,#screen-mushaf .juz-jump{max-width:760px;margin-inline:auto}
+#screen-mushaf .juz-jump{margin-bottom:18px}
+
+/* رأس السورة: لوحة مزخرفة زي صدر السورة في المصحف المطبوع */
+#screen-surah .surah-head{border-radius:18px;padding:26px 16px 20px;
+  border:2px solid var(--gold-bright);
+  box-shadow:var(--shadow),inset 0 0 0 5px #073b38,inset 0 0 0 7px rgba(217,164,65,.65)}
+#screen-surah .surah-head::after{inset:14px;border-radius:12px}
+#screen-surah .surah-head h2{display:inline-block;position:relative;z-index:1;
+  font-size:clamp(2rem,7vw,2.9rem);line-height:1.7;padding:2px 42px;
+  color:#ffe9b8;border:2px solid var(--gold-bright);border-radius:999px;
+  background:linear-gradient(180deg,rgba(217,164,65,.22),rgba(217,164,65,.06));
+  box-shadow:inset 0 0 0 3px rgba(7,59,56,.9),inset 0 0 0 4.5px rgba(217,164,65,.7)}
+#screen-surah .surah-head .sh-meta{position:relative;z-index:1;margin-top:10px;font-size:1rem}
+#screen-surah .surah-head .basmala{position:relative;z-index:1;
+  font-size:clamp(1.8rem,6vw,2.5rem);margin-top:14px;line-height:1.9}
+#screen-surah .recite-bar{margin-top:18px}
+#screen-surah .ayah-size-btn{font-weight:800}
+#screen-surah .ayah-size-btn:disabled{opacity:.35;cursor:default}
+
+/* صفحة المصحف نفسها: ورقة كبيرة بإطار مزدوج مزخرف تملأ الشاشة */
+#screen-surah .quran-page{position:relative;margin-top:18px;border-radius:10px;
+  min-height:72dvh;padding:clamp(20px,4.5vw,46px) clamp(16px,4.5vw,48px) clamp(18px,4vw,36px);
+  color:#2a2113;
+  background:
+    radial-gradient(700px 420px at 50% -8%,rgba(217,164,65,.20),transparent 62%),
+    linear-gradient(175deg,#fffaf0,#fdf3da 55%,#f9ecc9);
+  border:3px solid #b8862b;
+  box-shadow:var(--shadow),inset 0 0 0 6px #fdf6e0,inset 0 0 0 8px #0e5a55,
+    inset 0 0 0 11px #fdf6e0,inset 0 0 0 12.5px rgba(184,134,43,.75)}
+#screen-surah .quran-page::before,#screen-surah .quran-page::after{
+  content:"";position:absolute;width:34px;height:34px;pointer-events:none;opacity:.9;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6Z' fill='%23b8862b'/%3E%3Ccircle cx='12' cy='12' r='2.6' fill='%230e5a55'/%3E%3C/svg%3E");
+  background-size:contain;background-repeat:no-repeat}
+#screen-surah .quran-page::before{top:12px;inset-inline-start:12px}
+#screen-surah .quran-page::after{top:12px;inset-inline-end:12px}
+#screen-surah .quran-page .qp-head{font-family:Amiri,serif;font-size:1.08rem;font-weight:700;
+  color:#8a5a12;border-bottom:3px double rgba(184,134,43,.8);
+  padding:2px 44px 10px;margin-bottom:18px}
+#screen-surah .ayahs{font-size:clamp(1.95rem,6.2vw,2.7rem);line-height:2.2;text-align:justify}
+#screen-surah[data-ayah-size="0"] .ayahs{font-size:clamp(1.62rem,5.1vw,2.2rem)}
+#screen-surah[data-ayah-size="2"] .ayahs{font-size:clamp(2.3rem,7.4vw,3.25rem)}
+#screen-surah[data-ayah-size="3"] .ayahs{font-size:clamp(2.7rem,8.8vw,3.85rem)}
+#screen-surah .ayah:hover{background:rgba(217,164,65,.22)}
+#screen-surah .ayah.playing{background:rgba(14,124,134,.16);box-shadow:inset 0 0 0 1.5px #0e7c86}
+#screen-surah .ayah .a-num{min-width:1.85em;height:1.85em;font-size:.46em;
+  color:#fff8e7;border:1.5px solid #8a5a12;
+  box-shadow:inset 0 0 0 2px rgba(255,248,231,.75)}
+#screen-surah .qp-foot{display:flex;align-items:center;gap:14px;margin-top:22px;
+  color:#8a5a12;font-family:Amiri,serif;font-weight:700}
+#screen-surah .qp-foot::before,#screen-surah .qp-foot::after{content:"";flex:1;
+  border-top:3px double rgba(184,134,43,.8)}
+#screen-surah .qp-foot .qp-page-num{display:grid;place-items:center;
+  min-width:52px;height:52px;padding:0 10px;border-radius:50%;font-size:1.15rem;
+  color:#fff8e7;background:radial-gradient(circle at 35% 30%,#d9a441,#a9761f 78%);
+  border:2px solid #8a5a12;box-shadow:inset 0 0 0 3px rgba(255,248,231,.7)}
+@media (prefers-color-scheme:dark){
+  #screen-surah .quran-page{color:#f5ead0;
+    background:
+      radial-gradient(700px 420px at 50% -8%,rgba(217,164,65,.16),transparent 62%),
+      linear-gradient(175deg,#12303a,#0d2733 55%,#0a1f2b);
+    box-shadow:var(--shadow),inset 0 0 0 6px #0d2733,inset 0 0 0 8px #d9a441,
+      inset 0 0 0 11px #0d2733,inset 0 0 0 12.5px rgba(217,164,65,.6)}
+  #screen-surah .quran-page .qp-head{color:var(--gold-bright)}
+  #screen-surah .ayah:hover{background:rgba(217,164,65,.18)}
+  #screen-surah .ayah.playing{background:rgba(43,179,192,.20);box-shadow:inset 0 0 0 1.5px #2bb3c0}
+  #screen-surah .ayah .a-num{color:#1c1503}
+  #screen-surah .qp-foot{color:var(--gold-bright)}
+}
+
+/* ===== قصص الفيديو زي الصفحة الرئيسية في يوتيوب =====
+   صورة مصغرة كبيرة باين فيها اللي جوه الفيديو، وتحتها صورة
+   القناة وعنوان القصة ووصفها، ومدة الفيديو على الصورة */
+#screen-videos .video-grid,#screen-docs .video-grid{gap:30px 18px}
+@media(min-width:640px){
+  #screen-videos .video-grid,#screen-docs .video-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(min-width:1024px){
+  #screen-videos .video-grid,#screen-docs .video-grid{grid-template-columns:repeat(3,1fr)}
+}
+.video-card{background:transparent;border:none;box-shadow:none;border-radius:0;
+  padding:0;gap:12px;text-align:start}
+.video-card .v-thumb{position:relative;display:block;overflow:hidden;
+  aspect-ratio:16/9;border-radius:16px;background:#0a1f36;
+  border:1.5px solid var(--line);box-shadow:0 10px 26px rgba(60,40,8,.18)}
+.video-card .v-thumb img{width:100%;height:100%;display:block;object-fit:cover;
+  object-position:50% 64%;transition:transform .25s ease}
+.video-card:hover .v-thumb img,.video-card:focus-visible .v-thumb img{transform:scale(1.04)}
+.video-card .v-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:56px;height:56px;border-radius:50%;display:grid;place-items:center;
+  color:#fff8e7;background:rgba(10,31,54,.55);border:2px solid rgba(255,232,170,.9);
+  -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);
+  box-shadow:0 8px 22px rgba(0,0,0,.35);transition:transform .2s ease,background .2s ease}
+.video-card .v-play svg{width:24px;height:24px;margin-inline-start:3px}
+.video-card:hover .v-play{transform:translate(-50%,-50%) scale(1.1);background:rgba(124,45,62,.72)}
+.video-card .v-dur{position:absolute;bottom:9px;inset-inline-end:9px;
+  background:rgba(0,0,0,.82);color:#fff;border-radius:7px;padding:2px 8px;
+  font-size:.82rem;font-weight:700;line-height:1.6;direction:ltr;unicode-bidi:isolate}
+.video-card .doc-badge{position:absolute;top:9px;inset-inline-start:9px;
+  background:rgba(14,90,85,.92);box-shadow:0 4px 12px rgba(0,0,0,.3)}
+.video-card .v-meta{display:flex;gap:12px;align-items:flex-start;padding-inline:2px}
+.video-card .v-avatar{flex:0 0 42px;width:42px;height:42px;border-radius:50%;
+  overflow:hidden;border:1.5px solid var(--gold-bright);background:#0a1f36}
+.video-card .v-avatar img{width:100%;height:100%;display:block;object-fit:cover}
+.video-card .v-text{display:block;flex:1;min-width:0}
+.video-card .v-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+  overflow:hidden;font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;
+  font-size:1.18rem;font-weight:800;line-height:1.55;color:var(--ink)}
+.video-card .v-sub{display:block;color:var(--muted);font-size:.87rem;
+  font-weight:600;line-height:1.7;margin-top:2px}
+.video-card .v-sum{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+  overflow:hidden;color:var(--muted);font-size:.92rem;line-height:1.75;margin-top:2px}
+@media (prefers-reduced-motion:reduce){
+  .video-card .v-thumb img,.video-card .v-play{transition:none}
+  .video-card:hover .v-thumb img{transform:none}
+}
