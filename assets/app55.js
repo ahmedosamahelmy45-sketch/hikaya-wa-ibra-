@@ -228,7 +228,7 @@ function checkAdhanTime(){
     if(p.id==="sunrise"||!times[p.id]) continue;
     var diff=now-times[p.id];
     var key=now.getFullYear()+"-"+now.getMonth()+"-"+now.getDate()+"-"+p.id;
-    if(diff>=0&&diff<45000&&lastAdhanKey!==key){
+    if(diff>=0&&diff<150000&&lastAdhanKey!==key){
       lastAdhanKey=key;
       playAdhan(p.name);
     }

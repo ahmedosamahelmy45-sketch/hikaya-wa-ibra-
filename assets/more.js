@@ -699,8 +699,8 @@ applyStaticLang=function(){
 };
 
 /* ---------- بدء: رابط مباشر للأقسام الجديدة ---------- */
-APP_VERSION="٥.٤";
-$("app-version").textContent=LANG==="en"?"5.4":APP_VERSION;
+APP_VERSION="٥.٦";
+$("app-version").textContent=LANG==="en"?"5.6":APP_VERSION;
 (function(){
   var m=(location.hash||"").match(/^#\/(mushaf|surah|adhkar|tasbih|docs)(?:\/([a-z0-9-]+))?/);
   if(m&&currentRoute.name!==m[1]){

@@ -389,7 +389,7 @@ function copyText(text,okMsg){
    ورابط تحميل نسخة الأندرويد للتثبيت. لا نستخدم رابط الصفحة الحالي أبدًا،
    لأنه داخل Muse أو النسخة المتثبتة لا يفتح التطبيق عند من يستلم الدعوة. */
 var APP_OPEN_LINK="https://ahmedosamahelmy45-sketch.github.io/hikaya-wa-ibra-/";
-var APP_ANDROID_LINK="https://muse.ai/files/1604609169395859/1478115934536274/8ljhb114imlmz6c394hizalv/hikaya-wa-ibra-v54-small.apk";
+var APP_ANDROID_LINK="https://muse.ai/files/1604609169395859/2191453591733859/z9g5f1n0d28e9z4gex5dmomh/hikaya-wa-ibra-v55.apk";
 function shareInviteText(invite){
   var head=invite
     ? L("أدعوك لتجربة تطبيق «سبيل النور» من حكاية وعبرة — إعداد وكتابة وتصميم: أحمد أسامة حلمي",
