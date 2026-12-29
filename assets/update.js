@@ -7,7 +7,7 @@
    التقدم والنجوم والإعدادات بيتنقلوا مع التحديث ويفضلوا محفوظين.
    لينك ملف التثبيت (downloadUrl) احتياطي بس لو التحديث الداخلي فشل.
    من غير نت تشتغل النسخة اللي عندك عادي. */
-var APP_VERSION_NUM="5.4.0";
+var APP_VERSION_NUM="5.5.0";
 window.HIKAYA_VERSION=APP_VERSION_NUM;
 function verDisp(v){
   v=String(v||APP_VERSION_NUM).replace(/\.0$/,"");

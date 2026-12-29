@@ -389,14 +389,14 @@ function copyText(text,okMsg){
    ورابط تحميل نسخة الأندرويد للتثبيت. لا نستخدم رابط الصفحة الحالي أبدًا،
    لأنه داخل Muse أو النسخة المتثبتة لا يفتح التطبيق عند من يستلم الدعوة. */
 var APP_OPEN_LINK="https://ahmedosamahelmy45-sketch.github.io/hikaya-wa-ibra-/";
-var APP_ANDROID_LINK="https://muse.ai/files/1604609169395859/1726189659217529/2lp9ew5yvw9w0437ntsf64gi/hikaya-wa-ibra.apk";
+var APP_ANDROID_LINK="https://muse.ai/files/1604609169395859/1478115934536274/8ljhb114imlmz6c394hizalv/hikaya-wa-ibra-v54-small.apk";
 function shareInviteText(invite){
   var head=invite
     ? L("أدعوك لتجربة تطبيق «سبيل النور» من حكاية وعبرة — إعداد وكتابة وتصميم: أحمد أسامة حلمي",
         "I invite you to try the Sabil An-Noor app, from Hikaya wa Ibra — prepared, written and designed by Ahmed Osama Helmy")
     : L("تطبيق «سبيل النور» من حكاية وعبرة — إعداد وكتابة وتصميم: أحمد أسامة حلمي",
         "Sabil An-Noor app, from Hikaya wa Ibra — prepared, written and designed by Ahmed Osama Helmy");
-  var features=L("السيرة النبوية كاملة، قصص الأنبياء الخمسة والعشرين، قصص دينية موثقة، أربعون حديثًا صحيحًا من البخاري ومسلم، عشرة مستويات أسئلة دينية موثقة، آيات قرآنية بتفسيرها، قراءة واستماع بصوت الراوي مع آهات إسلامية هادئة، ومسابقة أسبوعية — بالعربية والإنجليزية.",
+  var features=L("السيرة النبوية كاملة، قصص الأنبياء الخمسة والعشرين، تسع وأربعون قصة دينية موثقة، ستون حديثًا صحيحًا موثقًا، مواقيت الأذان مع إمكانية تشغيل الأذان، عشرة مستويات أسئلة دينية موثقة، آيات قرآنية بتفسيرها، قراءة واستماع بصوت الراوي مع آهات إسلامية هادئة، ومسابقة أسبوعية — بالعربية والإنجليزية.",
     "The complete Seerah, the 25 prophets' stories, documented Islamic stories, forty authentic hadith from Bukhari and Muslim, ten levels of documented Islamic questions, Qur'an verses with explanation, reading and listening with narrator voices and calm Islamic ahat, and a weekly competition — in Arabic and English.");
   return head+"\n"+features;
 }
@@ -605,8 +605,8 @@ var LIB_I18N={
  "أصحاب الكهف وأصحاب الأخدود وقاتل التسعة والتسعين وذو القرنين ومريم ولقمان وغيرها، قصص من القرآن والسنة الصحيحة بعبرتها ومصدرها.":
  "The People of the Cave and the Ditch, the man who killed ninety-nine, Dhul-Qarnayn, Maryam, Luqman and more, from the Qur'an and authentic Sunnah with lesson and source.",
  "أحاديث صحيحة":"Authentic Hadith",
- "أربعون حديثًا من صحيحي البخاري ومسلم في الإيمان والأخلاق والمعاملات، لكل حديث راويه ومصدره وشرح مختصر وصوت بصوت الراوي.":
- "Forty hadith from Sahih al-Bukhari and Muslim on faith, manners and dealings, each with narrator, source, brief explanation and narration.",
+ "ستون حديثًا صحيحًا من البخاري ومسلم وكتب السنة الصحيحة في الإيمان والأخلاق والمعاملات، لكل حديث راويه ومصدره وشرح مختصر وصوت بصوت الراوي.":
+ "Sixty authentic hadith from Bukhari, Muslim and the books of Sunnah on faith, manners and dealings, each with narrator, source, brief explanation and narration.",
  "سيرة سيدنا محمد ﷺ كاملة في اثني عشر فصلًا موثقة من القرآن وصحيح السنة وكتب السيرة المعتمدة، من مولده في عام الفيل إلى وفاته ﷺ، تقرؤها بتقليب الصفحات أو تستمع إليها بصوت الحكواتي الثقيل.":
  "The complete biography of Prophet Muhammad ﷺ in twelve documented chapters from the Qur'an, authentic Sunnah and trusted Seerah books, from his birth in the Year of the Elephant to his death, to read page by page or hear.",
  "لا يوجد فصل بهذا الاسم، جرّب كلمة أخرى مثل: مولده، الهجرة، بدر.":
@@ -624,13 +624,13 @@ var LIB_I18N={
  "لا توجد قصة بهذا الاسم، جرّب كلمة أخرى مثل: الكهف، لقمان، مريم.":
  "No story with that name; try another word such as Cave, Luqman or Maryam.",
  "كل القصص الدينية الموثقة":"All documented Islamic stories",
- "أربعون حديثًا من صحيحي البخاري ومسلم في الإيمان والعبادة والقرآن والذكر والأخلاق والمعاملات، لكل حديث راويه ومصدره وشرح مختصر، واستمع إليه بصوت الحكواتي الثقيل.":
- "Forty hadith from Sahih al-Bukhari and Muslim on faith, worship, Qur'an, remembrance, manners and dealings, each with narrator, source and brief explanation, narrated by the Heavy Storyteller.",
+ "ستون حديثًا صحيحًا من البخاري ومسلم وكتب السنة الصحيحة في الإيمان والعبادة والقرآن والذكر والأخلاق والمعاملات، لكل حديث راويه ومصدره وشرح مختصر، واستمع إليه بصوت الحكواتي الثقيل.":
+ "Sixty authentic hadith from Bukhari, Muslim and the books of Sunnah on faith, worship, Qur'an, remembrance, manners and dealings, each with narrator, source and brief explanation, narrated by the Heavy Storyteller.",
  "لا يوجد حديث بهذه الكلمة، جرّب كلمة أخرى أو غيّر التصنيف.":
  "No hadith with that word; try another word or change the category.",
  "١٢ فصلًا للقراءة والاستماع":"12 chapters to read and hear",
  "١٤ قصة من القرآن والسنة":"14 stories from Qur'an and Sunnah",
- "٤٠ حديثًا من البخاري ومسلم":"40 hadith from Bukhari and Muslim"
+ "٦٠ حديثًا صحيحًا موثقًا":"60 authentic documented hadith"
 };
 for(var _k in LIB_I18N) I18N[_k]=LIB_I18N[_k];
 var _applyStaticLang=applyStaticLang;

@@ -640,14 +640,14 @@ var MORE_I18N={
  "Forty-eight stories and documentaries designed with real licensed photos, written subtitles and narration inside the app, each with summary, lesson and documented source.",
  "سيرة النبي محمد ﷺ كاملة في ثمانية عشر فصلًا: من مولده وبعثته وهجرته وغزواته الكبرى وفتح مكة إلى حجة الوداع وشمائله، للقراءة والاستماع.":
  "The complete biography of Prophet Muhammad ﷺ in eighteen chapters: birth, revelation, Hijrah, great battles, the conquest of Makkah, the Farewell Pilgrimage and his character, to read and hear.",
- "ثلاث وأربعون قصة من القرآن والسنة الصحيحة: أصحاب الكهف ومؤمن آل فرعون وسلمان الفارسي وبلال وخديجة وغيرها، بعبرتها ومصدرها، للقراءة والاستماع والمشاهدة.":
- "Forty-three stories from the Qur'an and authentic Sunnah: the People of the Cave, the believer of Pharaoh's house, Salman, Bilal, Khadijah and more, with lesson and source, to read, hear and watch.",
+ "تسع وأربعون قصة من القرآن والسنة الصحيحة: أصحاب الكهف ومؤمن آل فرعون وسلمان الفارسي وبلال وخديجة وغيرها، بعبرتها ومصدرها، للقراءة والاستماع.":
+ "Forty-nine stories from the Qur'an and authentic Sunnah: the People of the Cave, the believer of Pharaoh's house, Salman, Bilal, Khadijah and more, with lesson and source, to read and hear.",
  "قصص ووثائقيات دينية مصورة بالفيديو داخل التطبيق بمشاهد حقيقية مرخصة وترجمة مكتوبة وصوت الراوي، دون وجوه ظاهرة ودون حوار مخترع، لكل منها ملخصها وعبرتها ومصدرها الموثق. تتوقف الآهات تلقائيًا أثناء المشاهدة.":
  "Islamic stories and documentaries on video inside the app with real licensed scenes, written subtitles and narration, no visible faces and no invented dialogue, each with summary, lesson and source. The ahat pauses automatically while watching.",
  "سيرة سيدنا محمد ﷺ كاملة في ثمانية عشر فصلًا موثقة من القرآن وصحيح السنة وكتب السيرة المعتمدة، من مولده في عام الفيل إلى وفاته ﷺ وشمائله وأخلاقه، تقرؤها بتقليب الصفحات أو تستمع إليها بصوت الحكواتي الثقيل.":
  "The complete biography of Prophet Muhammad ﷺ in eighteen documented chapters from the Qur'an, authentic Sunnah and trusted Seerah books, from his birth to his death and character, to read page by page or hear.",
  "١٨ فصلًا للقراءة والاستماع":"18 chapters to read and hear",
- "٤٣ قصة من القرآن والسنة":"43 stories from Qur'an and Sunnah",
+ "٤٩ قصة من القرآن والسنة":"49 stories from Qur'an and Sunnah",
  "٤٨ قصة ووثائقيًا بالفيديو":"48 video stories & documentaries",
  "١١٤ سورة بخمسة قرّاء وتفسير الميسر":"114 surahs, five reciters & Al-Muyassar tafsir",
  "صباح ومساء وبعد الصلاة ونوم":"Morning, evening, after prayer & sleep",
